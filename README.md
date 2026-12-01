@@ -678,10 +678,10 @@ git clone https://github.com/YOUR_USERNAME/retail-demand-forecasting.git
 cd retail-demand-forecasting
 ```
 
-เปลี่ยน:
+:
 
 ```text
-YOUR_USERNAME
+
 ```
 
 เป็น GitHub Username ของคุณ
@@ -915,23 +915,15 @@ Production Monitoring
 
 # 👨‍💻 ผู้พัฒนา
 
-**YOUR NAME**
+**Konchawan Jansee**
 
 นักศึกษาที่สนใจด้าน:
 
 **AI • Machine Learning • Data Science**
 
-GitHub:
 
-```text
-https://github.com/YOUR_USERNAME
-```
 
-LinkedIn:
 
-```text
-YOUR_LINKEDIN_URL
-```
 
 ---
 
